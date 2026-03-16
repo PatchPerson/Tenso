@@ -246,7 +246,7 @@ jobs:
           echo "Changelog generated"
 
       - name: Create GitHub Release
-        uses: softprops/action-gh-release@v2.5.0
+        uses: softprops/action-gh-release@v2.6.1
         with:
           draft: false
           body_path: changelog.md
